@@ -1,0 +1,52 @@
+<script>
+const piosenki = [
+    {
+        tytul: "Video Games",
+        link: "https://www.youtube.com/results?search_query=lana+del+rey+video+games"
+    },
+    {
+        tytul: "Born to Die",
+        link: "https://www.youtube.com/results?search_query=lana+del+rey+born+to+die"
+    },
+    {
+        tytul: "Summertime Sadness",
+        link: "https://www.youtube.com/results?search_query=lana+del+rey+summertime+sadness"
+    },
+    {
+        tytul: "Young and Beautiful",
+        link: "https://www.youtube.com/results?search_query=lana+del+rey+young+and+beautiful"
+    },
+    {
+        tytul: "West Coast",
+        link: "https://www.youtube.com/results?search_query=lana+del+rey+west+coast"
+    },
+    {
+        tytul: "Ride",
+        link: "https://www.youtube.com/results?search_query=lana+del+rey+ride"
+    },
+    {
+        tytul: "Blue Jeans",
+        link: "https://www.youtube.com/results?search_query=lana+del+rey+blue+jeans"
+    },
+    {
+        tytul: "Norman Fucking Rockwell",
+        link: "https://www.youtube.com/results?search_query=lana+del+rey+norman+fucking+rockwell"
+    },
+    {
+        tytul: "Venice Bitch",
+        link: "https://www.youtube.com/results?search_query=lana+del+rey+venice+bitch"
+    },
+    {
+        tytul: "A&W",
+        link: "https://www.youtube.com/results?search_query=lana+del+rey+a+w"
+    }
+];
+
+function losuj() {
+    const song = piosenki[Math.floor(Math.random() * piosenki.length)];
+
+    document.getElementById("wynik").innerHTML =
+        "🎵 <b>" + song.tytul + "</b><br><br>" +
+        "<a href='" + song.link + "' target='_blank' style='color:#fff;text-decoration:underline;'>▶ Odsłuchaj piosenkę</a>";
+}
+</script>
